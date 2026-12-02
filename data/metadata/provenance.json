@@ -1,0 +1,44 @@
+{
+  "source_repository": "https://github.com/YujiaoHu/AMOVFLY-Dataset",
+  "commit_hash": "67069ed00ddbebd62b71aa9bb1272415e9b15ff8",
+  "retrieval_date": "2026-11-22T15:44:00Z",
+  "license": "Open access research dataset (GitHub public repository)",
+  "files": {
+    "Multi-Uav_infosheet.csv": {
+      "remote_path": "Multi-Uav_infosheet.csv",
+      "local_path": "data\\raw\\amovfly\\Multi-Uav_infosheet.csv",
+      "size_bytes": 1934,
+      "sha256": "ea11423aed2956f4937fa74bfba314aacb2c0b4a0cd98eabab248cc5ffee8f98"
+    },
+    "Flight_info.csv": {
+      "remote_path": "Flight_info.csv",
+      "local_path": "data\\raw\\amovfly\\Flight_info.csv",
+      "size_bytes": 31795,
+      "sha256": "7dc3015e6482fe11651f367dc7d2afd9178073b3ec60721885d21c2b511fc7f8"
+    },
+    "UavR_P200VarAS4_5.csv": {
+      "remote_path": "VAFS/VAFS/UavR_P200VarAS4_5.csv",
+      "local_path": "data\\raw\\amovfly\\UavR_P200VarAS4_5.csv",
+      "size_bytes": 1002614,
+      "sha256": "c5c9c6f1472c2bbead9990ddd39fc9fae00c0222c370dd09ee5fb22de3a2cdac"
+    },
+    "UavY_P0Random_3.csv": {
+      "remote_path": "Random/Random/UavY_P0Random_3.csv",
+      "local_path": "data\\raw\\amovfly\\UavY_P0Random_3.csv",
+      "size_bytes": 919787,
+      "sha256": "51791cc09ccc30acbc19497e20420447e2255139b31639c4264ff805d819a92d"
+    },
+    "UavR_P400VarAS4_5.csv": {
+      "remote_path": "VAFS/VAFS/UavR_P400VarAS4_5.csv",
+      "local_path": "data\\raw\\amovfly\\UavR_P400VarAS4_5.csv",
+      "size_bytes": 1022089,
+      "sha256": "49979a35d57c2a3584b2219e8654badd1fc058097596c016e3395daa81ccd6e9"
+    },
+    "UavY_P200Random_1.csv": {
+      "remote_path": "Random/Random/UavY_P200Random_1.csv",
+      "local_path": "data\\raw\\amovfly\\UavY_P200Random_1.csv",
+      "size_bytes": 870977,
+      "sha256": "92c8d920d9e31532a9c0f0ba4240252a5052a9ecd73e0c1c9a90578c2e05560f"
+    }
+  }
+}

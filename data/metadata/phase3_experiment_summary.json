@@ -1,0 +1,72 @@
+{
+  "10.0": {
+    "communication_radius_m": 10.0,
+    "total_snapshots": 2800,
+    "total_link_churn": 2,
+    "mean_link_churn_per_step": 0.0007145409074669524,
+    "mean_connectivity_ratio": 0.003928571428571429,
+    "fraction_of_time_connected": 0.003928571428571429,
+    "mean_connected_components": 1.9960714285714285,
+    "mean_link_duration_s": 2.2,
+    "max_link_duration_s": 2.2,
+    "topology_label": "GEOMETRIC CONNECTIVITY ESTIMATE",
+    "mean_let_s": 17.64079089956911,
+    "median_let_s": 1.3168091020682466
+  },
+  "25.0": {
+    "communication_radius_m": 25.0,
+    "total_snapshots": 2800,
+    "total_link_churn": 10,
+    "mean_link_churn_per_step": 0.0035727045373347625,
+    "mean_connectivity_ratio": 0.0925,
+    "fraction_of_time_connected": 0.0925,
+    "mean_connected_components": 1.9075,
+    "mean_link_duration_s": 51.800000000000004,
+    "max_link_duration_s": 51.800000000000004,
+    "topology_label": "GEOMETRIC CONNECTIVITY ESTIMATE",
+    "mean_let_s": 65.37452201326819,
+    "median_let_s": 15.492307698661431
+  },
+  "50.0": {
+    "communication_radius_m": 50.0,
+    "total_snapshots": 2800,
+    "total_link_churn": 30,
+    "mean_link_churn_per_step": 0.010718113612004287,
+    "mean_connectivity_ratio": 0.42714285714285716,
+    "fraction_of_time_connected": 0.42714285714285716,
+    "mean_connected_components": 1.572857142857143,
+    "mean_link_duration_s": 239.20000000000002,
+    "max_link_duration_s": 239.20000000000002,
+    "topology_label": "GEOMETRIC CONNECTIVITY ESTIMATE",
+    "mean_let_s": 36.73585290850322,
+    "median_let_s": 7.554096162476178
+  },
+  "75.0": {
+    "communication_radius_m": 75.0,
+    "total_snapshots": 2800,
+    "total_link_churn": 16,
+    "mean_link_churn_per_step": 0.0057163272597356195,
+    "mean_connectivity_ratio": 0.8714285714285714,
+    "fraction_of_time_connected": 0.8714285714285714,
+    "mean_connected_components": 1.1285714285714286,
+    "mean_link_duration_s": 488.0,
+    "max_link_duration_s": 488.0,
+    "topology_label": "GEOMETRIC CONNECTIVITY ESTIMATE",
+    "mean_let_s": 35.79627281948062,
+    "median_let_s": 13.63529406569359
+  },
+  "100.0": {
+    "communication_radius_m": 100.0,
+    "total_snapshots": 2800,
+    "total_link_churn": 0,
+    "mean_link_churn_per_step": 0.0,
+    "mean_connectivity_ratio": 1.0,
+    "fraction_of_time_connected": 1.0,
+    "mean_connected_components": 1.0,
+    "mean_link_duration_s": 560.0,
+    "max_link_duration_s": 560.0,
+    "topology_label": "GEOMETRIC CONNECTIVITY ESTIMATE",
+    "mean_let_s": 46.6786532951247,
+    "median_let_s": 21.02236154424256
+  }
+}

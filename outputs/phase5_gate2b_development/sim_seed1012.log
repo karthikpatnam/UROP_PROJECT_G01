@@ -1,0 +1,47 @@
+=== STDOUT ===
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+========================================================================
+  PHASE 5 GATE 2A: 20-NODE FANET FEASIBILITY PILOT SIMULATION
+========================================================================
+  [Config] Seed           : 1012
+  [Config] Trace File     : /mnt/p/UROP_PROJECT_G01/outputs/phase5_gate2b_development/mobility_swarm20_seed1012.trace
+  [Config] Nodes          : 20 (Group 1: 0-9, Group 2: 10-19)
+  [Config] Sim Duration   : 300 s (Warm-up: 5s, Active: 290s)
+  [Config] Radio Standard : IEEE 802.11p (10 MHz, 5.890 GHz, 21 dBm, QPSK 1/2)
+  [Config] Routing        : AODV Multi-Hop Routing
+  [Config] Traffic        : 12 Unicast Flows (8 Intra-Cluster, 4 Inter-Cluster)
+  [Config] Stagger Apps   : YES (50 ms offset per flow)
+========================================================================
+
+[Step 1] Creating 20 UAV Nodes...
+[Step 2] Loading RPGM-GM Mobility Trace (/mnt/p/UROP_PROJECT_G01/outputs/phase5_gate2b_development/mobility_swarm20_seed1012.trace)...
+  [OK] Installed mobility on all 20 nodes.
+[Step 3] Configuring IEEE 802.11p OCB Wireless Channel & PHY...
+  [OK] Assigned radio propagation streams (Base: 11121).
+[Step 4] Installing Internet Stack with AODV Multi-Hop Routing...
+  [OK] Assigned 10.1.1.0/24 subnet to all 20 nodes.
+[Step 5] Installing 12 Unicast Telemetry Flows...
+  [OK] Configured 12 CBR UDP telemetry flows (2900 pkts/flow, total offered = 34800 pkts).
+[Step 6] Installing FlowMonitor Engine...
+[Step 7] Executing Discrete-Event Simulation (300 s)...
+[Step 8] Extracting FlowMonitor QoS Metrics...
+  [OK] Saved FlowMonitor XML: /mnt/p/UROP_PROJECT_G01/outputs/phase5_gate2b_development/flowmon_swarm20_seed1012.xml
+  [OK] Saved Performance Metrics CSV: /mnt/p/UROP_PROJECT_G01/outputs/phase5_gate2b_development/metrics_summary_seed1012.csv
+
+========================================================================
+  SIMULATION PILOT EXECUTION SUMMARY
+========================================================================
+  Total Data Flows Tracked : 12 / 12
+  Total Data Packets Tx    : 34800
+  Total Data Packets Rx    : 29921
+  Total Data Packets Lost  : 4829
+  Aggregate Data PDR       : 85.98 %
+  AODV Control Packets Tx  : 11439
+  AODV Control Packets Rx  : 10838
+  Routing Overhead Ratio   : 0.3823 (AODV Tx / Data Rx)
+========================================================================
+
+
+=== STDERR ===
+

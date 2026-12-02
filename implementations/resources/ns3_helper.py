@@ -37,8 +37,8 @@ class NS3TraceValidator:
                 if not line or line.startswith("#"):
                     continue
 
-                # Match initial position: $node_(0) set X_ 100.5
-                pos_match = re.match(r'^\$node_\((\d+)\)\s+set\s+[XYZ]_\s+([0-9\.]+)', line)
+                # Match initial position: $node_(0) set X_ 100.5 or -50.2
+                pos_match = re.match(r'^\$node_\((\d+)\)\s+set\s+[XYZ]_\s+([-+]?[0-9\.]+)', line)
                 if pos_match:
                     node_ids.add(int(pos_match.group(1)))
                     continue

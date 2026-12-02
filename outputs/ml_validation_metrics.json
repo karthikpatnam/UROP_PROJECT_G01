@@ -1,0 +1,150 @@
+{
+  "status": "VALIDATED",
+  "framework": "XGBoost",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "learning_rate": 0.08,
+    "max_depth": 5,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "random_state": 42
+  },
+  "feature_set": [
+    "energy_res",
+    "dist_centroid",
+    "speed",
+    "degree",
+    "let_geom",
+    "rel_speed",
+    "snr_est",
+    "hist_pdr"
+  ],
+  "feature_importances": {
+    "energy_res": 0.011,
+    "dist_centroid": 0.0309,
+    "speed": 0.0004,
+    "degree": 0.0493,
+    "let_geom": 0.2358,
+    "rel_speed": 0.0211,
+    "snr_est": 0.0154,
+    "hist_pdr": 0.6362
+  },
+  "n_dev_seeds": 5,
+  "dev_seeds": [
+    1001,
+    1011,
+    1012,
+    1013,
+    1014
+  ],
+  "quarantined_eval_seeds": [
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010
+  ],
+  "total_samples": 14094,
+  "folds": [
+    {
+      "fold": 1,
+      "train_seeds": [
+        1011,
+        1012,
+        1013
+      ],
+      "val_seeds": [
+        1001,
+        1014
+      ],
+      "train_samples": 8454,
+      "val_samples": 5640,
+      "baseline": {
+        "mae": 0.0432,
+        "rmse": 0.0692,
+        "r2": -0.0002
+      },
+      "xgboost": {
+        "mae": 0.0011,
+        "rmse": 0.0032,
+        "r2": 0.9979
+      }
+    },
+    {
+      "fold": 2,
+      "train_seeds": [
+        1001,
+        1011,
+        1014
+      ],
+      "val_seeds": [
+        1012,
+        1013
+      ],
+      "train_samples": 8460,
+      "val_samples": 5634,
+      "baseline": {
+        "mae": 0.0424,
+        "rmse": 0.0659,
+        "r2": -0.0002
+      },
+      "xgboost": {
+        "mae": 0.0011,
+        "rmse": 0.0026,
+        "r2": 0.9985
+      }
+    },
+    {
+      "fold": 3,
+      "train_seeds": [
+        1001,
+        1012,
+        1013,
+        1014
+      ],
+      "val_seeds": [
+        1011
+      ],
+      "train_samples": 11274,
+      "val_samples": 2820,
+      "baseline": {
+        "mae": 0.0426,
+        "rmse": 0.0675,
+        "r2": -0.0
+      },
+      "xgboost": {
+        "mae": 0.001,
+        "rmse": 0.0027,
+        "r2": 0.9985
+      }
+    }
+  ],
+  "out_of_fold_metrics": {
+    "baseline": {
+      "mae": 0.0428,
+      "rmse": 0.0676,
+      "r2": -0.0001
+    },
+    "xgboost": {
+      "mae": 0.0011,
+      "rmse": 0.0028,
+      "r2": 0.9982
+    },
+    "mae_reduction_pct": 97.48,
+    "rmse_reduction_pct": 95.81
+  },
+  "full_development_fit": {
+    "mae": 0.0007,
+    "rmse": 0.0017,
+    "r2": 0.9993
+  },
+  "artifacts": {
+    "model_path": "models/xgb_pdr_predictor.json",
+    "scaler_path": "models/scaler.json",
+    "dataset_path": "outputs/ml_development_dataset.csv"
+  }
+}

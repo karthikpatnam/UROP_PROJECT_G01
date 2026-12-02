@@ -1,0 +1,74 @@
+{
+  "dataset_name": "AMOVFLY",
+  "source_repository": "https://github.com/YujiaoHu/AMOVFLY-Dataset",
+  "commit_hash": "67069ed00ddbebd62b71aa9bb1272415e9b15ff8",
+  "retrieval_date": "2026-11-22T15:44:00Z",
+  "unified_reference_origin": {
+    "latitude_deg": 34.029914,
+    "longitude_deg": 108.756545,
+    "altitude_m": 0.0,
+    "description": "Tangential origin point at flight test field (Xi'an, China) for unified local ENU coordinate projection"
+  },
+  "selected_flight_pairs": [
+    {
+      "pair_id": "PAIR_01",
+      "selection_rationale": "Identical nominal takeoff minute (2024/11/30 14:50), matching geographic test arena, high sampling density (~5 Hz), mixed trajectory profiles (VAFS waypoint flight vs 3D Random search trajectory)",
+      "uav1": {
+        "flight_id": "UavR_P200VarAS4_5",
+        "uav_id": "UAV_RED_01",
+        "source_file": "data/raw/amovfly/UavR_P200VarAS4_5.csv",
+        "remote_path": "VAFS/VAFS/UavR_P200VarAS4_5.csv",
+        "scenario": "VAFS",
+        "takeoff_datetime_str": "2024-11-30 14:50:00",
+        "nominal_duration_s": 578.20,
+        "raw_record_count": 2891,
+        "sampling_rate_hz": 5.0,
+        "battery_spec": "4S LiPo (14.2V - 16.8V)"
+      },
+      "uav2": {
+        "flight_id": "UavY_P0Random_3",
+        "uav_id": "UAV_YELLOW_01",
+        "source_file": "data/raw/amovfly/UavY_P0Random_3.csv",
+        "remote_path": "Random/Random/UavY_P0Random_3.csv",
+        "scenario": "Random",
+        "takeoff_datetime_str": "2024-11-30 14:50:00",
+        "nominal_duration_s": 560.00,
+        "raw_record_count": 2798,
+        "sampling_rate_hz": 5.0,
+        "battery_spec": "4S LiPo (11.4V - 16.2V)"
+      },
+      "temporal_overlap_duration_s": 560.00,
+      "usable_data_percentage": 100.0
+    },
+    {
+      "pair_id": "PAIR_02",
+      "selection_rationale": "Identical nominal takeoff minute (2024/11/30 15:19), concurrent flight duration over 8.7 minutes, variable speed waypoint following paired with pseudo-random spatial exploration",
+      "uav1": {
+        "flight_id": "UavR_P400VarAS4_5",
+        "uav_id": "UAV_RED_02",
+        "source_file": "data/raw/amovfly/UavR_P400VarAS4_5.csv",
+        "remote_path": "VAFS/VAFS/UavR_P400VarAS4_5.csv",
+        "scenario": "VAFS",
+        "takeoff_datetime_str": "2024-11-30 15:19:00",
+        "nominal_duration_s": 589.88,
+        "raw_record_count": 2941,
+        "sampling_rate_hz": 5.0,
+        "battery_spec": "4S LiPo (13.8V - 16.8V)"
+      },
+      "uav2": {
+        "flight_id": "UavY_P200Random_1",
+        "uav_id": "UAV_YELLOW_02",
+        "source_file": "data/raw/amovfly/UavY_P200Random_1.csv",
+        "remote_path": "Random/Random/UavY_P200Random_1.csv",
+        "scenario": "Random",
+        "takeoff_datetime_str": "2024-11-30 15:19:00",
+        "nominal_duration_s": 527.41,
+        "raw_record_count": 2638,
+        "sampling_rate_hz": 5.0,
+        "battery_spec": "4S LiPo (13.7V - 16.4V)"
+      },
+      "temporal_overlap_duration_s": 527.41,
+      "usable_data_percentage": 100.0
+    }
+  ]
+}

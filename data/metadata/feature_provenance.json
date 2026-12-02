@@ -1,0 +1,142 @@
+{
+  "timestamp": {
+    "definition": "Synchronized ISO-8601 UTC timestamp",
+    "unit": "ISO-8601 string",
+    "source": "AMOVFLY takeoff datetime + elapsed flight seconds",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Strictly monotonic, no gaps"
+  },
+  "node_id": {
+    "definition": "Canonical integer UAV node identifier (0 for UAV 1, 1 for UAV 2)",
+    "unit": "integer ID",
+    "source": "Platform mapping configuration",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Always present"
+  },
+  "x_coord_m": {
+    "definition": "Local Cartesian Easting coordinate relative to unified ground origin",
+    "unit": "meters (m)",
+    "source": "WGS84 GPS latitude/longitude transformed to local ENU",
+    "category": "DERIVED_FROM_MEASUREMENT",
+    "missing_behavior": "Complete, zero missing"
+  },
+  "y_coord_m": {
+    "definition": "Local Cartesian Northing coordinate relative to unified ground origin",
+    "unit": "meters (m)",
+    "source": "WGS84 GPS latitude/longitude transformed to local ENU",
+    "category": "DERIVED_FROM_MEASUREMENT",
+    "missing_behavior": "Complete, zero missing"
+  },
+  "z_coord_m": {
+    "definition": "Local Cartesian Up coordinate (height above takeoff datum)",
+    "unit": "meters (m)",
+    "source": "Fused barometric altimeter + GPS EKF altitude",
+    "category": "DERIVED_FROM_MEASUREMENT",
+    "missing_behavior": "Complete, zero missing"
+  },
+  "velocity_x_mps": {
+    "definition": "Ground velocity East component",
+    "unit": "m/s",
+    "source": "Autopilot EKF state estimate",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Complete"
+  },
+  "velocity_y_mps": {
+    "definition": "Ground velocity North component",
+    "unit": "m/s",
+    "source": "Autopilot EKF state estimate",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Complete"
+  },
+  "velocity_z_mps": {
+    "definition": "Ground velocity Up (climb/descent) component",
+    "unit": "m/s",
+    "source": "Autopilot EKF state estimate",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Complete"
+  },
+  "speed_mps": {
+    "definition": "Scalar 3D speed magnitude sqrt(vx^2 + vy^2 + vz^2)",
+    "unit": "m/s",
+    "source": "Derived kinematic norm",
+    "category": "DERIVED_FROM_MEASUREMENT",
+    "missing_behavior": "Always non-negative"
+  },
+  "acceleration_mps2": {
+    "definition": "Scalar 3D linear acceleration magnitude sqrt(ax^2 + ay^2 + az^2)",
+    "unit": "m/s\u00b2",
+    "source": "3-axis IMU linear accelerometer measurements",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Complete"
+  },
+  "neighbor_count": {
+    "definition": "Number of active geometric neighbors within communication radius R",
+    "unit": "count",
+    "source": "Geometric topology graph (d_ij <= R)",
+    "category": "GEOMETRIC_MODEL",
+    "missing_behavior": "Integer in [0, N-1]"
+  },
+  "neighbor_distance_m": {
+    "definition": "3D Euclidean distance to the primary neighbor node",
+    "unit": "meters (m)",
+    "source": "Pairwise local ENU distance",
+    "category": "DERIVED_FROM_MEASUREMENT",
+    "missing_behavior": "Strictly positive"
+  },
+  "relative_speed_mps": {
+    "definition": "Magnitude of relative velocity vector ||v_i - v_j||",
+    "unit": "m/s",
+    "source": "Pairwise kinematic velocity vector difference",
+    "category": "DERIVED_FROM_MEASUREMENT",
+    "missing_behavior": "Always non-negative"
+  },
+  "radial_velocity_mps": {
+    "definition": "Radial rate of separation d(dist)/dt = (r . v_rel) / dist",
+    "unit": "m/s",
+    "source": "Pairwise projection of relative velocity onto line-of-sight vector",
+    "category": "DERIVED_FROM_MEASUREMENT",
+    "missing_behavior": "Signed float (+ for diverging, - for converging)"
+  },
+  "geometric_let_s": {
+    "definition": "Predicted Link Expiration Time solving ||r + v*t||^2 = R^2 for connected links",
+    "unit": "seconds (s)",
+    "source": "Quadratic geometric link departure equation",
+    "category": "GEOMETRIC_MODEL",
+    "missing_behavior": "None / NaN if currently disconnected"
+  },
+  "mobility_similarity": {
+    "definition": "Exploratory group mobility similarity heuristic combining spatial proximity, speed difference, and cosine velocity alignment (inherited from legacy cluster_formation.py; not physically validated)",
+    "unit": "dimensionless score [0.0, 1.0]",
+    "source": "Weighted multi-factor heuristic formula S_ij (0.4 S_spatial + 0.3 S_speed + 0.3 S_dir)",
+    "category": "EXPLORATORY_HEURISTIC",
+    "missing_behavior": "Clamped to [0.0, 1.0]; exploratory use only"
+  },
+  "battery_voltage_v": {
+    "definition": "Terminal battery pack voltage",
+    "unit": "Volts (V)",
+    "source": "Onboard 4S LiPo battery monitor",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Measured in [11.4V, 16.8V]"
+  },
+  "battery_current_a": {
+    "definition": "Instantaneous electrical current drawn from battery",
+    "unit": "Amperes (A)",
+    "source": "Hall-effect power distribution board current sensor",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Measured in [0A, 35A]"
+  },
+  "battery_power_w": {
+    "definition": "Instantaneous electrical power dissipation (V * I)",
+    "unit": "Watts (W)",
+    "source": "Real-time product of measured voltage and current",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Non-negative"
+  },
+  "battery_remaining_pct": {
+    "definition": "Normalized remaining battery state of charge (SoC)",
+    "unit": "percentage (%)",
+    "source": "Autopilot Coulomb-counting EKF",
+    "category": "DIRECT_MEASUREMENT",
+    "missing_behavior": "Monotonically discharging in [0%, 100%]"
+  }
+}

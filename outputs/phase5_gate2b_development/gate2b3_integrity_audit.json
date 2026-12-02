@@ -1,0 +1,296 @@
+{
+  "audit_id": "GATE2B3-AUDIT-20261125",
+  "gate": "Phase 5 Gate 2B.3",
+  "title": "Independent Development Dataset Integrity Audit",
+  "timestamp_utc": "2026-11-25T17:40:06Z",
+  "auditor": "DeepMind Antigravity Agent Architecture",
+  "dataset_scope": {
+    "development_seeds": [
+      1001,
+      1011,
+      1012,
+      1013,
+      1014
+    ],
+    "evaluation_seeds_quarantined": [
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+    ]
+  },
+  "seed_audits": {
+    "1001": {
+      "seed": 1001,
+      "accounting": {
+        "offered_packets": 34800,
+        "received_packets": 32749,
+        "lost_packets": 2051,
+        "in_flight_unresolved": 0,
+        "reconciliation_formula": "Tx = Rx + Lost + InFlight",
+        "reconciled": true
+      },
+      "metrics": {
+        "full_run_agg_pdr_pct": 94.11,
+        "intra_cluster_pdr_pct": 99.99,
+        "inter_cluster_pdr_pct": 82.34,
+        "mean_per_flow_ip_throughput_kbps": 21.38,
+        "aggregate_ip_throughput_kbps": 256.57,
+        "aggregate_application_goodput_kbps": 231.28,
+        "mean_packet_delay_ms": 2.718,
+        "mean_jitter_ms": 1.547,
+        "min_cpa_distance_m": 11.0556
+      },
+      "hashes": {
+        "trace": "168cee0039fdb5bbf5b52d3f08d48f9853295ca28bff2390d3bd013392ad1942",
+        "csv_wide": "adc72ee6d4a19a579243d7c12d58c1032c371d697e39966e0990d59a2824f9a7",
+        "csv_long": "4f8600ba581c7e770248bba5d19517e782631c8d3db163ff722b61ab8aeb53ff",
+        "flowmon_xml": "15edfcaa00188c0518ba2df2b8c70222c98168e4b6c76d2338399a9200dbfdaf",
+        "metrics_csv": "5c7ce1ecd4408ba0519c7414efc18d0ab84a65ae43a6856b6e4170abb82685fc"
+      },
+      "cpa_evaluations": 570000,
+      "cpa_barrier_satisfied": true,
+      "status": "PASS"
+    },
+    "1011": {
+      "seed": 1011,
+      "accounting": {
+        "offered_packets": 34800,
+        "received_packets": 31677,
+        "lost_packets": 3123,
+        "in_flight_unresolved": 0,
+        "reconciliation_formula": "Tx = Rx + Lost + InFlight",
+        "reconciled": true
+      },
+      "metrics": {
+        "full_run_agg_pdr_pct": 91.03,
+        "intra_cluster_pdr_pct": 91.03,
+        "inter_cluster_pdr_pct": 91.03,
+        "mean_per_flow_ip_throughput_kbps": 20.68,
+        "aggregate_ip_throughput_kbps": 248.16,
+        "aggregate_application_goodput_kbps": 223.71,
+        "mean_packet_delay_ms": 2.538,
+        "mean_jitter_ms": 1.312,
+        "min_cpa_distance_m": 10.2806
+      },
+      "hashes": {
+        "trace": "a28dd84ce8f5aa27480556e39c509323ae46e5cb912d2a80bc341cecd180f2f8",
+        "csv_wide": "b01f1b3e0acdce7a50ce6bd965cc9eae26e98a274ee4f82fe26c9db61834da35",
+        "csv_long": "8889c73eeba37fcfe2198543a1529c775101f3229b8f426c3be82a960b122366",
+        "flowmon_xml": "b77bba368751f0aa614ee3a9e47bae701e03e18d539df891294abdbb39223bc6",
+        "metrics_csv": "188530a228f1bcb5b6d51bb664200c9996ba09df803eb84be4f1c7b42d4d69ed"
+      },
+      "cpa_evaluations": 570000,
+      "cpa_barrier_satisfied": true,
+      "status": "PASS"
+    },
+    "1012": {
+      "seed": 1012,
+      "accounting": {
+        "offered_packets": 34800,
+        "received_packets": 29921,
+        "lost_packets": 4829,
+        "in_flight_unresolved": 50,
+        "reconciliation_formula": "Tx = Rx + Lost + InFlight",
+        "reconciled": true
+      },
+      "metrics": {
+        "full_run_agg_pdr_pct": 85.98,
+        "intra_cluster_pdr_pct": 99.9,
+        "inter_cluster_pdr_pct": 58.14,
+        "mean_per_flow_ip_throughput_kbps": 19.53,
+        "aggregate_ip_throughput_kbps": 234.41,
+        "aggregate_application_goodput_kbps": 211.29,
+        "mean_packet_delay_ms": 2.821,
+        "mean_jitter_ms": 1.879,
+        "min_cpa_distance_m": 9.541
+      },
+      "hashes": {
+        "trace": "5359df96516226f9f134b2b6bce9da47478fb04b40bdbac29d62191f1f519e2f",
+        "csv_wide": "f3c0be334bfdf10bf660b0b48179951f883d594ab8a7d3534435255431859066",
+        "csv_long": "9cb0c0e13303362d8a3ce5febcdaeeb1b86c7adc19cd53ccbe2aa923e14bfb35",
+        "flowmon_xml": "27cb5def24b75990da9351625b0b023df76efd584e7206796e42651635c832c1",
+        "metrics_csv": "8d8d3c24be4305ee619a608e74e7c4a4ce5b4ca2c0aefff03bfd92a722156516"
+      },
+      "cpa_evaluations": 570000,
+      "cpa_barrier_satisfied": true,
+      "status": "PASS"
+    },
+    "1013": {
+      "seed": 1013,
+      "accounting": {
+        "offered_packets": 34800,
+        "received_packets": 31804,
+        "lost_packets": 2996,
+        "in_flight_unresolved": 0,
+        "reconciliation_formula": "Tx = Rx + Lost + InFlight",
+        "reconciled": true
+      },
+      "metrics": {
+        "full_run_agg_pdr_pct": 91.39,
+        "intra_cluster_pdr_pct": 95.52,
+        "inter_cluster_pdr_pct": 83.14,
+        "mean_per_flow_ip_throughput_kbps": 20.76,
+        "aggregate_ip_throughput_kbps": 249.17,
+        "aggregate_application_goodput_kbps": 224.61,
+        "mean_packet_delay_ms": 3.03,
+        "mean_jitter_ms": 1.861,
+        "min_cpa_distance_m": 9.8014
+      },
+      "hashes": {
+        "trace": "f5446f99f3eba5f7a9455c19fe79369cb12e324629c3260368a1a9ae02720353",
+        "csv_wide": "d96aa3f8201bd5a38bcbd3f0050afe0d22b95bcdb8708c6ca12e9148d4798c28",
+        "csv_long": "130acf696e4fbe34d549778f63053f0fb6365e3bed6d54478d5d81b749e7cab8",
+        "flowmon_xml": "d25444d7516c0453e816f976c8267005cf80ca87594ca4a800af697c6e071c10",
+        "metrics_csv": "4ce9c303ce21b924503f10a6c75160f931c2d41dd29f9622396be85d56a840c6"
+      },
+      "cpa_evaluations": 570000,
+      "cpa_barrier_satisfied": true,
+      "status": "PASS"
+    },
+    "1014": {
+      "seed": 1014,
+      "accounting": {
+        "offered_packets": 34800,
+        "received_packets": 30667,
+        "lost_packets": 4133,
+        "in_flight_unresolved": 0,
+        "reconciliation_formula": "Tx = Rx + Lost + InFlight",
+        "reconciled": true
+      },
+      "metrics": {
+        "full_run_agg_pdr_pct": 88.12,
+        "intra_cluster_pdr_pct": 100.0,
+        "inter_cluster_pdr_pct": 64.38,
+        "mean_per_flow_ip_throughput_kbps": 20.02,
+        "aggregate_ip_throughput_kbps": 240.26,
+        "aggregate_application_goodput_kbps": 216.57,
+        "mean_packet_delay_ms": 2.839,
+        "mean_jitter_ms": 1.603,
+        "min_cpa_distance_m": 8.7969
+      },
+      "hashes": {
+        "trace": "fdbce07a07acb0fd15783990f9cddf112be40f009460f73c3557dc9602f4b62c",
+        "csv_wide": "260759ae31c571188eb4e8325de362111357db1d26e1d8efccf9cd2c7d179294",
+        "csv_long": "955c243dc14e14d9b0001eaee2d23223406ada33fe4a9457b319d50671d18f51",
+        "flowmon_xml": "8c3fd11c93203c1a35c416f03b5e20649ad38b1c7008623add1fb383727dea89",
+        "metrics_csv": "2628fa02ba93976d483db11d9aa9840ad20df5d72fb4f030c00268b7b0cce507"
+      },
+      "cpa_evaluations": 570000,
+      "cpa_barrier_satisfied": true,
+      "status": "PASS"
+    }
+  },
+  "seed_1012_investigation": {
+    "unresolved_packets": 50,
+    "flow_affected": 9,
+    "flow_endpoints": {
+      "src": "Node 0 (10.1.1.1)",
+      "dst": "Node 10 (10.1.1.11)",
+      "type": "Inter-Cluster"
+    },
+    "transmission_window": {
+      "start_s": 5.4,
+      "stop_s": 295.3,
+      "offered_pkts": 2900
+    },
+    "reception_summary": {
+      "rx_packets": 112,
+      "lost_packets": 2738,
+      "in_flight_unresolved": 50
+    },
+    "timing_analysis": {
+      "time_first_tx_s": 5.4,
+      "time_last_tx_s": 295.3,
+      "time_first_rx_s": 25.403,
+      "time_last_rx_s": 295.302,
+      "last_delay_ms": 2.148,
+      "sim_stop_time_s": 300.0,
+      "drain_margin_s": 4.7,
+      "flowmon_max_per_hop_delay_s": 10.0
+    },
+    "physical_kinematics": {
+      "initial_distance_m": 152.97,
+      "distance_at_290s_m": 289.06,
+      "distance_at_295s_m": 324.07,
+      "distance_at_300s_m": 327.92,
+      "range_limit_m": 300.0
+    },
+    "determination": "Right-censored / Unresolved at simulation termination due to link detachment exceeding 802.11p range. Packets buffered in AODV request queue and transmitted before shutdown could not be confirmed lost because elapsed time (4.7s) was strictly less than FlowMonitor MaxPerHopDelay (10.0s).",
+    "censoring_classification": "RIGHT_CENSORED"
+  },
+  "unresolved_packet_policy": {
+    "mandated_policy": "Dual-Tier Censoring & Truncation Protocol",
+    "tier_1_window_truncation": "ML training and target extraction window is constrained to t in [10.0, 290.0]s across all seeds, enforcing a 10.0s terminal drain buffer before sim termination.",
+    "tier_2_target_masking": "Any rolling prediction window (t, t+H] where InFlightPackets > 0 must have its target masked as NaN (CENSORED) and excluded from training loss gradients.",
+    "forbidden_actions": "Do not silently count unresolved packets as losses (0) or deliveries (1)."
+  },
+  "groupkfold_validation": {
+    "n_splits": 3,
+    "grouping_variable": "simulation_seed",
+    "folds": {
+      "fold_1": {
+        "train_seeds": [
+          1001,
+          1012,
+          1013
+        ],
+        "val_seeds": [
+          1011,
+          1014
+        ],
+        "train_share": 0.6,
+        "val_share": 0.4,
+        "overlap": []
+      },
+      "fold_2": {
+        "train_seeds": [
+          1011,
+          1012,
+          1014
+        ],
+        "val_seeds": [
+          1001,
+          1013
+        ],
+        "train_share": 0.6,
+        "val_share": 0.4,
+        "overlap": []
+      },
+      "fold_3": {
+        "train_seeds": [
+          1001,
+          1011,
+          1013,
+          1014
+        ],
+        "val_seeds": [
+          1012
+        ],
+        "train_share": 0.8,
+        "val_share": 0.2,
+        "overlap": []
+      }
+    },
+    "seed_overlap_detected": false,
+    "eval_seeds_detected": false,
+    "complete_evaluation_verified": true
+  },
+  "audit_criteria_matrix": {
+    "CRIT-1_SEED_IDENTITY_AND_CONFIG": "PASS",
+    "CRIT-2_CONTINUOUS_CPA_BARRIER": "PASS",
+    "CRIT-3_PACKET_ACCOUNTING_CONSERVATION": "PASS",
+    "CRIT-4_SEED1012_INFLIGHT_RECONCILIATION": "PASS",
+    "CRIT-5_UNRESOLVED_PACKET_POLICY_DEFINED": "PASS",
+    "CRIT-6_CRYPTOGRAPHIC_HASH_VERIFICATION": "PASS",
+    "CRIT-7_EVALUATION_QUARANTINE_PRESERVATION": "PASS",
+    "CRIT-8_GROUPKFOLD_LEAKAGE_FREEDOM": "PASS",
+    "CRIT-9_METRIC_DEFINITIONS_SEPARATION": "PASS"
+  },
+  "final_verdict": "READY FOR EXPLICIT GATE 3 AUTHORIZATION"
+}

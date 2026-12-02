@@ -1,0 +1,2 @@
+run_id,sim_time_s,warm_up_s,warm_down_s,active_duration_s,total_tx_packets,total_rx_packets,total_lost_packets,pdr,mean_delay_ms,mean_jitter_ms,throughput_kbps,max_pos_error_m,mean_pos_error_m,comm_energy_joules,propulsion_power_watts
+mve_run1,559.80,5.00,2.00,552.80,6747,6747,0,1.000000,1.561,0.013,102.72,0.000000e+00,0.000000e+00,839.70,228.00
